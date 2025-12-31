@@ -119,6 +119,7 @@ Sensitive parameters (e.g. passwords, tokens) are automatically marked as `no_lo
     telegramBotToken: "1111"
     telegramChatID: "2222"
     state: present
+```
 ### Edit notification
 
 ```yaml
