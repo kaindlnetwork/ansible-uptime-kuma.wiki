@@ -133,7 +133,7 @@ Sensitive parameters (e.g. passwords, tokens) are automatically marked as `no_lo
     telegramBotToken: "6666"
     telegramChatID: "7777"
     state: present
-
+```
 ### Remove notification
 
 ```yaml
@@ -144,7 +144,7 @@ Sensitive parameters (e.g. passwords, tokens) are automatically marked as `no_lo
     api_password: secret123
     name: Notification 1
     state: absent
-
+```
 ### Authors
 
 Fabian Kaindl
